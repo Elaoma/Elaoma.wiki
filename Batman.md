@@ -4,13 +4,13 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title> Batman </title>
+
 </head> 
 <div> 
 	<div style="background-color: papayawhip;" < div>
 	<body>
 		<body style="margin 0">
-	<title>Batman</title>
+
 	<link rel="icon" href="https://icon-library.com/images/icon-batman/icon-batman-28.jpg">
 	<header>
 		<header img style="text-align :center">
